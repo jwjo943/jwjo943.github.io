@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-15",
+  "fetchedAt": "2026-11-22",
   "sellFlag": "Y",
   "truncated": false,
   "source": {
@@ -10,10 +10,10 @@
     "documentDownloadMethod": "POST file_name=<fileName>"
   },
   "counts": {
-    "products": 104,
-    "salesTerms": 805,
-    "documents": 2181,
-    "riders": 31
+    "products": 106,
+    "salesTerms": 808,
+    "documents": 2187,
+    "riders": 33
   },
   "products": [
     {
@@ -13416,6 +13416,66 @@
       ]
     },
     {
+      "idx": 2624,
+      "name": "실손의료비보장 선택형 할인특약",
+      "isRider": true,
+      "category": {
+        "sellType": "SD",
+        "sellTypeName": "특약",
+        "goodsType": "GA",
+        "goodsTypeName": "보장성",
+        "label": "특약 > 보장성"
+      },
+      "sourceUrl": "https://www.hanwhalife.com/main/disclosure/goods/disclosurenotice/DF_GDDN000_P10000.do?MENU_ID1=DF_GDGL000&MENU_ID2=DF_GDGL000_P10000&schText=%EC%8B%A4%EC%86%90%EC%9D%98%EB%A3%8C%EB%B9%84%EB%B3%B4%EC%9E%A5+%EC%84%A0%ED%83%9D%ED%98%95+%ED%95%A0%EC%9D%B8%ED%8A%B9%EC%95%BD",
+      "terms": [
+        {
+          "sellStart": "2026-11-23",
+          "sellEnd": "",
+          "onSale": true,
+          "documents": [
+            {
+              "kind": "사업방법서",
+              "fileName": "실손의료비보장 선택형 할인특약_사업방법서_20261123.pdf"
+            },
+            {
+              "kind": "약관",
+              "fileName": "실손의료비보장 선택형 할인특약_약관_20261123.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "idx": 2625,
+      "name": "5세대 실손의료비전환 특별할인특약",
+      "isRider": true,
+      "category": {
+        "sellType": "SD",
+        "sellTypeName": "특약",
+        "goodsType": "GA",
+        "goodsTypeName": "보장성",
+        "label": "특약 > 보장성"
+      },
+      "sourceUrl": "https://www.hanwhalife.com/main/disclosure/goods/disclosurenotice/DF_GDDN000_P10000.do?MENU_ID1=DF_GDGL000&MENU_ID2=DF_GDGL000_P10000&schText=5%EC%84%B8%EB%8C%80+%EC%8B%A4%EC%86%90%EC%9D%98%EB%A3%8C%EB%B9%84%EC%A0%84%ED%99%98+%ED%8A%B9%EB%B3%84%ED%95%A0%EC%9D%B8%ED%8A%B9%EC%95%BD",
+      "terms": [
+        {
+          "sellStart": "2026-11-23",
+          "sellEnd": "",
+          "onSale": true,
+          "documents": [
+            {
+              "kind": "사업방법서",
+              "fileName": "5세대 실손의료비전환 특별할인특약_사업방법서_20261123.pdf"
+            },
+            {
+              "kind": "약관",
+              "fileName": "5세대 실손의료비전환 특별할인특약_약관_20261123.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "idx": 2609,
       "name": "대리청구인지정서비스특약",
       "isRider": true,
@@ -13549,9 +13609,24 @@
       "sourceUrl": "https://www.hanwhalife.com/main/disclosure/goods/disclosurenotice/DF_GDDN000_P10000.do?MENU_ID1=DF_GDGL000&MENU_ID2=DF_GDGL000_P10000&schText=%EC%8B%A4%EC%86%90%EC%9D%98%EB%A3%8C%EB%B9%84%EB%B3%B4%EC%9E%A5+%EA%B3%84%EC%95%BD%EC%A0%84%ED%99%98%ED%8A%B9%EC%95%BD%E2%85%A2",
       "terms": [
         {
-          "sellStart": "2026-05-06",
+          "sellStart": "2026-11-23",
           "sellEnd": "",
           "onSale": true,
+          "documents": [
+            {
+              "kind": "사업방법서",
+              "fileName": "실손의료비보장 계약전환특약Ⅲ_사업방법서_20261123.pdf"
+            },
+            {
+              "kind": "약관",
+              "fileName": "실손의료비보장 계약전환특약Ⅲ_약관_20261123.pdf"
+            }
+          ]
+        },
+        {
+          "sellStart": "2026-05-06",
+          "sellEnd": "2026-11-22",
+          "onSale": false,
           "documents": [
             {
               "kind": "사업방법서",
